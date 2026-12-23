@@ -2,7 +2,7 @@
 
 **Aidina Ishema Kayitare** | IT Support Specialist
 
-Hands-on IT support experience in remote troubleshooting, user account
+Hands-on IT support experience in remote and in-person troubleshooting, user account
 management, ticket documentation and customer service.
 
 ## Skills

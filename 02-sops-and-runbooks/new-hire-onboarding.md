@@ -1,7 +1,6 @@
 # SOP: New Hire Account & Workstation Provisioning
 
-**Audience:** Tier 1 / Desktop Support  
-**Trigger:** Approved HR onboarding ticket received at least 48 hours prior to start date.
+Approved HR onboarding ticket received at least 48 hours prior to start date.
 
 ## 1. Identity & Licensing (AD / Entra ID)
 * Verify manager approval, department, job title, and start date on the HR ticket.

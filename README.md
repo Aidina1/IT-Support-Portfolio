@@ -1,6 +1,6 @@
 # IT-Support-Portfolio
 
-**Aidina Ishema Kayitare** | IT Support Specialist | New Westminster, BC
+**Aidina Ishema Kayitare** | IT Support Specialist
 
 Hands-on IT support experience in remote troubleshooting, user account
 management, ticket documentation and customer service.

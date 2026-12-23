@@ -36,8 +36,3 @@ management, ticket documentation and customer service.
 * [New Hire Account & Workstation Provisioning](./02-sops-and-runbooks/new-hire-onboarding.md)
 * [MFA Reset & Caller Identity Verification](./02-sops-and-runbooks/mfa-reset-verification.md)
 * [Windows 11 Workstation Deployment Checklist](./02-sops-and-runbooks/workstation-deployment.md)
-
-### Support Scripts (PowerShell)
-* [Get-EndpointDiagnostics.ps1](./03-scripts/Get-EndpointDiagnostics.ps1) — Pulls OS build, uptime, disk/RAM health, and recent critical Event Log errors
-* [Reset-NetworkStack.ps1](./03-scripts/Reset-NetworkStack.ps1) — Automates DNS flush, DHCP lease renewal, and Winsock reset
-* [New-ADUserBatch.ps1](./03-scripts/New-ADUserBatch.ps1) — Provisions standardized AD accounts and security groups from CSV
